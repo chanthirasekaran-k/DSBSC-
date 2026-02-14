@@ -49,10 +49,19 @@ Model Waveform
 
 Program
 
+<img width="1897" height="1121" alt="Screenshot 2026-02-14 084606" src="https://github.com/user-attachments/assets/989f0cf3-fb23-41ed-ab89-ce3d96e0b7b1" />
+
+
 Output Graph
+
+<img width="1919" height="1144" alt="Screenshot 2026-02-14 084734" src="https://github.com/user-attachments/assets/b875b8a2-6722-4ddc-83a6-2f6e2413b9c9" />
+
 
 
 Tablular Column
+
+![WhatsApp Image 2026-02-14 at 8 48 39 AM](https://github.com/user-attachments/assets/cb4f7b37-d3d0-4bd7-a94e-f87a7d37e6e8)
+
 
 
 Result
